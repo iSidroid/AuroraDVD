@@ -10,8 +10,7 @@ Punto de entrada principal de la aplicación.
 Autor:
 Isidro Riquelme
 
-Versión:
-0.1.0-dev
+
 """
 
 import sys

@@ -8,13 +8,13 @@ Módulo:
 Responsabilidad:
     Contiene las constantes globales de la aplicación.
 """
-
+from auroradvd import __version__
 # ----------------------------------------------------------------------
 # Información de la aplicación
 # ----------------------------------------------------------------------
 
 APP_NAME = "AuroraDVD"
-APP_VERSION = "0.1.0-dev"
+APP_VERSION = __version__
 
 # ----------------------------------------------------------------------
 # Ventana principal

@@ -26,3 +26,7 @@ build/
 .pytest_cache/
 
 .DS_Store
+
+# Python packaging metadata
+*.egg-info/
+.eggs/
